@@ -1,4 +1,4 @@
-# Acai-Expresso---Diego-
+# Açaí Expresso | PFUS-03 | Diego Ribeiro
 Atividade de Teste De Back-end. Dupla: Gabriel Pompermayer e Arthur Rigoni
 
 **NÃO É POSSÍVEL ATUALIZAR NEM CADASTRAR NOVOS PRODUTOS DEVIDO À AUSÊNCIA DOS ARQUIVOS *processa_produto.php, atualiza.php*.**
